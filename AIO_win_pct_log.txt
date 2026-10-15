@@ -1,0 +1,31 @@
+Panel: 4,761 school-years, 238 schools
+
+Football win % filled: 2,209 rows (99.6% of FBS school-years)
+Basketball win % filled: 4,759 rows (100.0% of all school-years)
+
+FBS school-years without an FBS football record:
+                             school   fy
+University of Alabama at Birmingham 2016
+University of Alabama at Birmingham 2017
+          University of Connecticut 2021
+   Florida International University 2005
+        Western Kentucky University 2008
+        New Mexico State University 2021
+        Coastal Carolina University 2017
+            Old Dominion University 2014
+            Old Dominion University 2021
+  (Expected: seasons with no football - UAB 2015-16, the 2020 season for UConn,
+   New Mexico State, and Old Dominion - and first FBS-transition years where the
+   game data still lists the school as FCS.)
+
+Short seasons, flagged not removed:
+  Football (< 8 games):   38 rows
+  Basketball (< 15 games): 6 rows
+
+Average win % by conference tier (FBS football / all basketball):
+             fb_win_pct  bb_win_pct
+conf_tier                          
+FCS               0.470       0.460
+Group of 5        0.462       0.531
+No Football         NaN       0.485
+Power             0.567       0.595

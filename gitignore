@@ -1,0 +1,7 @@
+# Raw IPEDS downloads: large, and AIO_get_ipeds.py can recreate them
+AIO_ipeds_raw/
+
+# Mac and Python clutter
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/

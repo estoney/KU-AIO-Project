@@ -1,0 +1,46 @@
+Downloading IPEDS data for 240 schools, years 2004-2024
+
+[admissions] columns from the portal: unitid, year, fips, number_applied, number_admitted, number_enrolled_ft, number_enrolled_pt, number_enrolled_total, sex
+  applications <- number_applied
+  admitted <- number_admitted
+  enrolled_first_year <- number_enrolled_total
+
+[fte] columns from the portal: unitid, year, fips, level_of_study, credit_hours, contact_hours, acttype, est_fte, rep_fte
+  ug_fte <- est_fte
+
+[grad_rates] columns from the portal: unitid, year, fips, cohort_year, institution_level, subcohort, race, sex, cohort_rev, exclusions, cohort_adj_150pct, completers_150pct, transfers_out, still_enrolled_long_program, completers_100pct, still_enrolled, no_longer_enrolled, completion_rate_150pct
+  grad_rate_150 <- completion_rate_150pct
+  grad_cohort <- cohort_adj_150pct
+
+Coverage (schools with data) by IPEDS year:
+            applications  admitted  enrolled_first_year  ug_fte  grad_rate_150  grad_cohort  admit_rate  yield_rate
+ipeds_year                                                                                                         
+2004                 223       223                  223     239            239          239         223         223
+2005                 224       224                  224     239            239          239         224         224
+2006                 225       225                  225     239            239          239         225         225
+2007                 228       228                  228     239            239          239         228         228
+2008                 227       227                  227     239            239          239         227         227
+2009                 229       229                  229     239            239          239         229         229
+2010                 230       230                  230     239            239          239         230         230
+2011                 230       230                  230     239            239          239         230         230
+2012                 231       231                  231     239            239          239         231         231
+2013                 232       232                  232     239            239          239         232         232
+2014                 233       233                  233     240            240          240         233         233
+2015                 235       235                  235     240            240          240         235         235
+2016                 235       235                  235     240            240          240         235         235
+2017                 235       235                  235     240            240          240         235         235
+2018                 235       235                  235     240            240          240         235         235
+2019                 235       235                  235     239            239          239         235         235
+2020                 234       234                  234     239            239          239         234         234
+2021                 234       234                  234     240            240          240         234         234
+2022                 235       235                  235     240            240          240         235         235
+2023                 236       236                  236     240            240          240         236         236
+2024                 236       236                  236     240              0            0         236         236
+
+Spot check - University of Kansas (unitid 155317):
+ unitid  ipeds_year  applications  admitted  enrolled_first_year  ug_fte  grad_rate_150  grad_cohort  admit_rate  yield_rate
+ 155317        2020       15042.0   13678.0               3829.0 18140.0           0.66       4027.0    0.909321    0.279939
+ 155317        2021       15275.0   14129.0               4119.0 17458.0           0.67       4123.0    0.924975    0.291528
+ 155317        2022       16204.0   14234.0               4457.0 17786.0           0.69       4072.0    0.878425    0.313124
+ 155317        2023       19226.0   16958.0               5259.0 19215.0           0.69       4094.0    0.882035    0.310119
+ 155317        2024       22363.0   20905.0               5323.0 20522.0            NaN          NaN    0.934803    0.254628

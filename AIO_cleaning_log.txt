@@ -1,0 +1,32 @@
+Loaded 5,040 rows: 240 schools, FY2005-FY2025
+Filled 5 blank subdivision values with each school's previous year
+
+Rows dropped:
+   173  Division II year (not yet Division I)
+   105  No financial data reported
+     1  Total revenue of $0 (data error)
+Added inflation-adjusted '_real' columns in FY2025 dollars (CPI-U, July-June fiscal-year averages)
+
+Clean dataset: 4,761 rows, 238 schools
+
+School-years by conference tier:
+conf_tier
+FCS            1600
+Power          1107
+Group of 5     1104
+No Football     950
+
+Pre- vs post-NIL rows:
+post_nil
+Pre-NIL (FY2005-2021)     3819
+Post-NIL (FY2022-2025)     942
+
+Figure Sense flags:
+  Revenue exactly equals expenses: 546 rows (11.5%) - schools covering the gap with transfers
+  Reported $0 athletics debt:      1089 rows
+
+Known gaps (handle in later steps):
+  - Academic spending is blank for FY2023-2025 -> pull from IPEDS if needed
+  - Athlete counts are FY2025 only -> use EADA for earlier years
+  - Scholarships and NIL revenue share are FY2025 only (new NCAA categories)
+  - Pittsburgh and Temple have no FY2025 data (Pennsylvania records exemption)

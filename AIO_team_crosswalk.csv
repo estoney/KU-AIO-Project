@@ -1,0 +1,241 @@
+unitid,school,espn_id,espn_name
+100654,Alabama A&M University,2010,Alabama A&M
+100724,Alabama State University,2011,Alabama State
+175342,Alcorn State University,2016,Alcorn State
+197869,Appalachian State University,2026,App State
+104151,Arizona State University,9,Arizona State
+106458,Arkansas State University,2032,Arkansas State
+100858,Auburn University,2,Auburn
+219602,Austin Peay State University,2046,Austin Peay
+150136,Ball State University,2050,Ball State
+196079,"Binghamton University, The State University of New York",2066,Binghamton
+142115,Boise State University,68,Boise State
+201441,Bowling Green State University,189,Bowling Green
+110422,California Polytechnic State University,13,Cal Poly
+110486,"California State University, Bakersfield",2934,Cal State Bakersfield
+110556,"California State University, Fresno",278,Fresno State
+110565,"California State University, Fullerton",2239,Cal State Fullerton
+110608,"California State University, Northridge",2463,Cal State Northridge
+110617,"California State University, Sacramento",16,Sacramento State
+128771,Central Connecticut State University,2115,Central Connecticut
+169248,Central Michigan University,2117,Central Michigan
+144005,Chicago State University,2130,Chicago State
+217882,Clemson University,228,Clemson
+202134,Cleveland State University,325,Cleveland State
+218724,Coastal Carolina University,324,Coastal Carolina
+217819,College of Charleston (South Carolina),232,Charleston
+126818,Colorado State University,36,Colorado State
+162283,Coppin State University,2154,Coppin State
+130934,Delaware State University,2169,Delaware State
+198464,East Carolina University,151,East Carolina
+220075,East Tennessee State University,2193,East Tennessee State
+224554,East Texas A&M University,2837,East Texas A&M
+144892,Eastern Illinois University,2197,Eastern Illinois
+156620,Eastern Kentucky University,2198,Eastern Kentucky
+169798,Eastern Michigan University,2199,Eastern Michigan
+235097,Eastern Washington University,331,Eastern Washington
+133650,Florida A&M University,50,Florida A&M
+133669,Florida Atlantic University,2226,Florida Atlantic
+433660,Florida Gulf Coast University,526,Florida Gulf Coast
+133951,Florida International University,2229,Florida International
+134097,Florida State University,52,Florida State
+232186,George Mason University,2244,George Mason
+139755,Georgia Institute of Technology,59,Georgia Tech
+139931,Georgia Southern University,290,Georgia Southern
+139940,Georgia State University,2247,Georgia State
+159009,Grambling State University,2755,Grambling
+142276,Idaho State University,304,Idaho State
+145813,Illinois State University,2287,Illinois State
+151324,Indiana State University,282,Indiana State
+151351,"Indiana University, Bloomington",84,Indiana
+151111,Indiana University-Purdue University Indianapolis,85,IU Indianapolis
+153603,Iowa State University,66,Iowa State
+175856,Jackson State University,2296,Jackson State
+101480,Jacksonville State University,55,Jacksonville State
+232423,James Madison University,256,James Madison
+155399,Kansas State University,2306,Kansas State
+486840,Kennesaw State University,338,Kennesaw State
+203517,Kent State University,2309,Kent State
+226091,Lamar University,2320,Lamar
+110583,Long Beach State University,299,Long Beach State
+232566,Longwood University,2344,Longwood
+159391,Louisiana State University,99,LSU
+159647,Louisiana Tech University,2348,Louisiana Tech
+237525,Marshall University,276,Marshall
+159717,McNeese State University,2377,McNeese
+204024,Miami University,193,Miami (OH)
+171100,Michigan State University,127,Michigan State
+220978,Middle Tennessee State University,2393,Middle Tennessee
+176080,Mississippi State University,344,Mississippi State
+176044,Mississippi Valley State University,2400,Mississippi Valley State
+179566,Missouri State University,2623,Missouri State
+180461,Montana State University,147,Montana State
+157386,Morehead State University,2413,Morehead State
+163453,Morgan State University,2415,Morgan State
+157401,Murray State University,93,Murray State
+185828,New Jersey Institute of Technology,2885,NJIT
+188030,New Mexico State University,166,New Mexico State
+159966,Nicholls State University,2447,Nicholls
+232937,Norfolk State University,2450,Norfolk State
+199102,North Carolina A&T State University,2448,North Carolina A&T
+199157,North Carolina Central University,2428,North Carolina Central
+199193,North Carolina State University,152,NC State
+200332,North Dakota State University,2449,North Dakota State
+105330,Northern Arizona University,2464,Northern Arizona
+147703,Northern Illinois University,2459,Northern Illinois
+157447,Northern Kentucky University,94,Northern Kentucky
+160038,Northwestern State University,2466,Northwestern State
+171571,Oakland University,2473,Oakland
+204857,Ohio University,195,Ohio
+207388,Oklahoma State University,197,Oklahoma State
+232982,Old Dominion University,295,Old Dominion
+209542,Oregon State University,204,Oregon State
+214777,Pennsylvania State University,213,Penn State
+209807,Portland State University,2502,Portland State
+227526,Prairie View A&M University,2504,Prairie View A&M
+243780,Purdue University,2509,Purdue
+151102,Purdue University Fort Wayne,2870,Purdue Fort Wayne
+233277,Radford University,2515,Radford
+186380,"Rutgers, The State University of New Jersey-New Brunswick",164,Rutgers
+227881,Sam Houston State University,2534,Sam Houston
+122409,San Diego State University,21,San Diego State
+122755,San Jose State University,23,San José State
+218733,South Carolina State University,2569,South Carolina State
+219356,South Dakota State University,2571,South Dakota State
+179557,Southeast Missouri State University,2546,Southeast Missouri State
+160612,Southeastern Louisiana University,2545,SE Louisiana
+149231,Southern Illinois University Edwardsville,2565,SIU Edwardsville
+149222,Southern Illinois University at Carbondale,79,Southern Illinois
+160621,"Southern University, Baton Rouge",2582,Southern
+230603,Southern Utah University,253,Southern Utah
+228431,Stephen F. Austin State University,2617,Stephen F. Austin
+196097,Stony Brook University,2619,Stony Brook
+228529,Tarleton State University,2627,Tarleton State
+216339,Temple University,218,Temple
+221838,Tennessee State University,2634,Tennessee State
+221847,Tennessee Technological University,2635,Tennessee Tech
+228723,Texas A & M University,245,Texas A&M
+224147,Texas A&M University-Corpus Christi,357,Texas A&M-Corpus Christi
+229063,Texas Southern University,2640,Texas Southern
+228459,Texas State University,326,Texas State
+229115,Texas Tech University,2641,Texas Tech
+217864,The Citadel,2643,The Citadel
+204796,The Ohio State University,194,Ohio State
+221759,The University of Tennessee,2633,Tennessee
+221740,The University of Tennessee at Chattanooga,236,Chattanooga
+221768,The University of Tennessee at Martin,2630,UT Martin
+227368,The University of Texas Rio Grande Valley,292,UT Rio Grande Valley
+164076,Towson University,119,Towson
+102368,Troy University,2653,Troy
+128328,U.S. Air Force Academy,2005,Air Force
+197036,U.S. Military Academy,349,Army
+164155,U.S. Naval Academy,2426,Navy
+196060,"University at Albany, State University of New York",399,UAlbany
+196088,"University at Buffalo, The State University of New York",2084,Buffalo
+200800,University of Akron,2006,Akron
+100751,University of Alabama,333,Alabama
+100663,University of Alabama at Birmingham,5,UAB
+104179,University of Arizona,12,Arizona
+106397,University of Arkansas,8,Arkansas
+106245,University of Arkansas at Little Rock,2031,Little Rock
+106412,"University of Arkansas, Pine Bluff",2029,Arkansas-Pine Bluff
+110635,"University of California, Berkeley",25,California
+110644,"University of California, Davis",302,UC Davis
+110653,"University of California, Irvine",300,UC Irvine
+110662,"University of California, Los Angeles",26,UCLA
+110671,"University of California, Riverside",27,UC Riverside
+110680,"University of California, San Diego",28,UC San Diego
+110705,"University of California, Santa Barbara",2540,UC Santa Barbara
+106704,University of Central Arkansas,2110,Central Arkansas
+132903,University of Central Florida,2116,UCF
+201885,University of Cincinnati,2132,Cincinnati
+126614,University of Colorado Boulder,38,Colorado
+129020,University of Connecticut,41,UConn
+130943,University of Delaware,48,Delaware
+134130,University of Florida,57,Florida
+139959,University of Georgia,61,Georgia
+141574,"University of Hawaii, Manoa",62,Hawai'i
+225511,University of Houston,248,Houston
+142285,University of Idaho,70,Idaho
+145600,University of Illinois Chicago,82,UIC
+145637,University of Illinois Urbana-Champaign,356,Illinois
+153658,University of Iowa,2294,Iowa
+155317,University of Kansas,2305,Kansas
+157085,University of Kentucky,96,Kentucky
+160658,University of Louisiana at Lafayette,309,Louisiana
+159993,University of Louisiana at Monroe,2433,UL Monroe
+157289,University of Louisville,97,Louisville
+161253,University of Maine,311,Maine
+163338,University of Maryland Eastern Shore,2379,Maryland Eastern Shore
+163268,"University of Maryland, Baltimore County",2378,UMBC
+163286,"University of Maryland, College Park",120,Maryland
+166629,University of Massachusetts Amherst,113,Massachusetts
+166513,University of Massachusetts Lowell,2349,UMass Lowell
+220862,University of Memphis,235,Memphis
+170976,University of Michigan,130,Michigan
+174066,"University of Minnesota, Twin Cities",135,Minnesota
+176017,University of Mississippi,145,Ole Miss
+178396,"University of Missouri, Columbia",142,Missouri
+178402,University of Missouri-Kansas City,140,Kansas City
+180489,University of Montana,149,Montana
+181394,University of Nebraska Omaha,2437,Omaha
+181464,University of Nebraska-Lincoln,158,Nebraska
+182281,"University of Nevada, Las Vegas",2439,UNLV
+182290,"University of Nevada, Reno",2440,Nevada
+183044,University of New Hampshire,160,New Hampshire
+187985,University of New Mexico,167,New Mexico
+159939,University of New Orleans,2443,New Orleans
+101879,University of North Alabama,2453,North Alabama
+199111,University of North Carolina Asheville,2427,UNC Asheville
+199139,University of North Carolina at Charlotte,2429,Charlotte
+199148,University of North Carolina at Greensboro,2430,UNC Greensboro
+199218,University of North Carolina at Wilmington,350,UNC Wilmington
+199120,"University of North Carolina, Chapel Hill",153,North Carolina
+200280,University of North Dakota,155,North Dakota
+136172,University of North Florida,2454,North Florida
+227216,University of North Texas,249,North Texas
+127741,University of Northern Colorado,2458,Northern Colorado
+154095,University of Northern Iowa,2460,Northern Iowa
+207500,University of Oklahoma,201,Oklahoma
+209551,University of Oregon,2483,Oregon
+215293,University of Pittsburgh,221,Pittsburgh
+217484,University of Rhode Island,227,Rhode Island
+102094,University of South Alabama,6,South Alabama
+218663,University of South Carolina,2579,South Carolina
+218742,University of South Carolina Upstate,2908,South Carolina Upstate
+219471,University of South Dakota,233,South Dakota
+137351,University of South Florida,58,South Florida
+151306,University of Southern Indiana,88,Southern Indiana
+176372,University of Southern Mississippi,2572,Southern Miss
+228769,University of Texas at Arlington,250,UT Arlington
+228778,University of Texas at Austin,251,Texas
+228796,University of Texas at El Paso,2638,UTEP
+229027,University of Texas at San Antonio,2636,UTSA
+206084,University of Toledo,2649,Toledo
+230764,University of Utah,254,Utah
+231174,University of Vermont,261,Vermont
+234076,University of Virginia,258,Virginia
+236948,University of Washington,264,Washington
+141334,University of West Georgia,2698,West Georgia
+240277,University of Wisconsin-Green Bay,2739,Green Bay
+240444,University of Wisconsin-Madison,275,Wisconsin
+240453,University of Wisconsin-Milwaukee,270,Milwaukee
+240727,University of Wyoming,2751,Wyoming
+230728,Utah State University,328,Utah State
+230171,Utah Tech University,3101,Utah Tech
+230737,Utah Valley University,3084,Utah Valley
+234030,Virginia Commonwealth University,2670,VCU
+234085,Virginia Military Institute,2678,VMI
+233921,Virginia Polytechnic Institute and State University,259,Virginia Tech
+236939,Washington State University,265,Washington State
+230782,Weber State University,2692,Weber State
+238032,West Virginia University,277,West Virginia
+200004,Western Carolina University,2717,Western Carolina
+149772,Western Illinois University,2710,Western Illinois
+157951,Western Kentucky University,98,Western Kentucky
+172699,Western Michigan University,2711,Western Michigan
+156125,Wichita State University,2724,Wichita State
+231624,William & Mary,2729,William & Mary
+218964,Winthrop University,2737,Winthrop
+206604,Wright State University,2750,Wright State
+206695,Youngstown State University,2754,Youngstown State

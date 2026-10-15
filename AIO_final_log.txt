@@ -1,0 +1,16 @@
+Graduation rates: reporting year minus cohort entry year = 5 (read from the raw files)
+
+Final dataset: 4,761 school-years, 238 schools, 62 columns
+Spending per student uses inflation-adjusted (FY2025) dollars
+
+Share of school-years with each variable, by period:
+post_nil            Post-NIL FY2022-25  Pre-NIL FY2005-21
+fb_win_pct                        0.47               0.46
+bb_win_pct                        1.00               1.00
+ipeds_applications                0.73               0.97
+ipeds_ug_fte                      0.75               1.00
+ipeds_grad_rate                   0.50               1.00
+
+Newest graduation rate: FY2023, describing students who entered in fall 2018 - before NIL began (July 2021).
+Applications and enrollment run through FY2024; FY2025 rows have no IPEDS data yet.
+Extreme graduation rates flagged (<15% or >98%): 11 rows
