@@ -20,7 +20,7 @@ We combine 21 years of athletic department finances (FY2005–FY2025) for 238 pu
 
 | Source | What it provides | How we got it |
 |---|---|---|
-| [Knight-Newhouse College Athletics Database](https://knightnewhousedata.org/) | Athletic revenues, expenses, subsidies, debt, conference (FY2005–2025) | Custom report export (`Custom_Reporting_Results_Data.xlsx`) |
+| [Knight-Newhouse College Athletics Database](https://knightnewhousedata.org/) | Athletic revenues, expenses, subsidies, debt, conference (FY2005–2025) | Custom report export, not included in this repo (see step 2 below) |
 | ESPN game results via [sportsdataverse](https://github.com/sportsdataverse/sportsdataverse-py) | Football and men's basketball win-loss records | `AIO_get_game_records.py` → `AIO_team_records.csv` |
 | IPEDS via the [Urban Institute Education Data Portal](https://educationdata.urban.org/) | Applications, admissions, first-year enrollment, enrollment (FTE), graduation rates | `AIO_get_ipeds.py` → `AIO_ipeds.csv` |
 | [FRED CPI-U (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) | Inflation adjustment to FY2025 dollars | Downloaded as CSV → `AIO_cpi_u_monthly.csv` |
@@ -38,6 +38,8 @@ Schools are linked across sources by their **IPEDS ID** (`unitid`). Game results
 (On Windows, or if your Python lives elsewhere, use `python -m pip install -r requirements.txt`.)
 
 ### 2. Rebuild the dataset and charts
+The Knight-Newhouse export is not included in this repo. To rebuild from scratch, build a custom report at knightnewhousedata.org (public Division I schools, FY2005 to FY2025) and save it in this folder as Custom_Reporting_Results_Data.xlsx. You can also skip this step: the finished dataset (AIO_final_dataset.csv) is already included, so the notebooks in step 3 run as is.
+
 Make sure `Custom_Reporting_Results_Data.xlsx` and `AIO_cpi_u_monthly.csv` are in the folder, then run:
 ```
 /usr/local/bin/python3 AIO_run_all.py
@@ -71,7 +73,6 @@ All charts are saved to `AIO_figures/`.
 | `AIO_Model1_Winning.ipynb` | Model 1A (football) and 1B (basketball) |
 | `AIO_Model2_Finances.ipynb` | Model 2A (expenses), 2B (subsidies), 2C (debt) + pre-trend check |
 | `AIO_Model3_Institutional.ipynb` | Model 3A (applications), 3B (enrollment), 3C (graduation rate) + Power-only check |
-| `AIO_Model3_Students.ipynb` | Supplement: winning (instead of spending) vs. applications and enrollment |
 
 Every notebook follows the same process: Understand the problem & data → Model Specification → Model Estimation → Diagnostic Checking → Modeling Adjustments → Model Assessment (train/test MSE) → Model Deployment.
 
@@ -93,3 +94,11 @@ Every notebook follows the same process: Understand the problem & data → Model
 
 ## Naming
 Every file and variable starts with `AIO_` / `aio_`.
+
+## Team
+
+Ethan Stonecipher, Santiago Servin, and Colin Sandefur, University of Kansas. 1st place, KU AIO Case Competition (November 2026).
+
+## License
+
+The code is released under the MIT License (see LICENSE). The data comes from the public sources listed above and stays subject to their terms.

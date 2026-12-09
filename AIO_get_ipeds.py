@@ -136,7 +136,7 @@ def summarize(name, spec, raw, unitids):
         found = next((c for c in candidates if c in df.columns), None)
         if found is None:
             log(f"  ** Couldn't find a column for {new_name} (looked for {candidates}). "
-                "Send this log to Claude. **")
+                "Check the column names in AIO_ipeds_log.txt. **")
             continue
         values = pd.to_numeric(df[found], errors="coerce")
         # The portal codes missing values as negative numbers (-1, -2, -3)
